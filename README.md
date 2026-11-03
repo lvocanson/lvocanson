@@ -1,17 +1,11 @@
-## Welcome to my GitHub profile 👋
+## Hi, I'm Lucas 👋
 
-🇫🇷 I'm a C++ enthusiast from France.
+I'm a game programmer and C++ developer from France. For the past three years, I've worked on Unreal Engine in C++: gameplay systems, the gameplay framework, replication and networking.
 
-📌 Take a look at the pinned repositories below to discover some of my projects.
+I like working with tight constraints: low memory, low latency, small binaries. In my free time, I make small projects to learn something new: a language feature, an idiom, or a limit I want to test. I mostly write modern C++, and I've been learning Rust lately.
 
-👨‍💻 You can also find some reusable code snippets in my [Gist](https://gist.github.com/lvocanson).
+📌 Have a look at my pinned repositories below. I'm always happy to talk about them!
 
-⭐️ If you find something useful or interesting, feel free to star it!
+🌍 **Open to new opportunities** in game programming or embedded software. I'm happy to relocate anywhere in the world.
 
-📫 Contact me on [LinkedIn](https://www.linkedin.com/in/lvocanson).
-
-<p>
-  <img height=120 src="https://github-readme-stats.vercel.app/api/top-langs/?username=lvocanson&theme=radical&show_icons=true&hide_border=false&layout=compact" />
-  <img height=120 src="https://github-readme-stats.vercel.app/api?username=lvocanson&theme=radical&show_icons=true&hide_border=false&count_private=true" />
-  <img height=120 src="https://github-readme-streak-stats.herokuapp.com/?user=lvocanson&theme=radical&hide_border=false" />
-</p>
+📫 [LinkedIn](https://www.linkedin.com/in/lvocanson) · [Gists](https://gist.github.com/lvocanson)
